@@ -1,0 +1,334 @@
+
+
+.section{
+    max-width: 1440px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: center;
+    gap: 42px;
+}
+.img{
+    gap: 10px;
+}
+.menu{
+    display: flex;
+    gap: 10px;
+
+}
+.menu button{
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 7px;
+}
+form{
+    width: 600px;
+    height:50px ;
+    border: 1px solid gray  ;
+    display: flex;
+    border-radius: 7px;
+
+   
+}
+form input{
+    width: 100%;
+    height: auto;
+    border: none;
+    padding-left: 10px;
+    border-radius: 7px;
+}
+.button{
+    width: 40px;
+    height: 45px;
+    border: none;
+
+    
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.icon1{
+    display: flex;
+    gap: 10px;
+}
+.tanlov{
+    max-width: 1440px;
+    width: 100%;
+    height: 40px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+.tanlov1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.tanlov2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: gray;
+}
+.move{
+    max-width: 1440px;
+    height: auto;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+.move img{
+    max-width:1345px ;
+    width: 100%;
+    padding-top: 20px;
+}
+.kategoria{
+    max-width: 1440px;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap:22px ;
+    padding-top: 20px;
+}
+.ayiqcha{
+    max-width: 320px;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(183, 185, 185);
+    border-radius: 20px;
+    gap: 10px;
+}
+.parent{
+    max-width: 1340px;
+    width: 100%;
+    height: 1600px;
+    margin: auto;
+   
+     gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(3,490px);
+}
+.child{
+    width: 100%;
+    height: 100%;
+   
+   
+}
+.child:nth-child(1){
+   background: url(/img/rasmN1.jpg);
+   background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+   
+}
+.chek{
+    width: 245px;
+    height: 302px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.child-1{
+    width: 245px;
+    height: 16px;
+    display: flex;
+    justify-content: end;
+}
+.child0{
+   display: flex;
+   font-size: 12px;
+   padding-left: 5px;
+}
+.child1{
+    width: 61px;
+    height: 18px;
+    display: flex;
+    background-color: white;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+.child2{
+    width: 105px;
+    height: 18px;
+    display: flex;
+    background-color: rgb(223, 7, 136);
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 8px;
+}
+.sharh-1{
+    width: 232px;
+    height: 156px;
+    padding: 10px;
+
+}
+.sharh1{
+    display: flex;
+    color: rgb(25, 25, 83);
+    gap: 5px;
+}
+.sharh-2{
+    color: gray;
+}
+.sharh2{
+    width: 100px;
+    height: 18px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.sharh4{
+    display: flex;
+    
+}
+span{
+    color: gray;
+}
+.shopping{
+    padding-left:  5px;
+}
+.shopping button{
+    width: 224px;
+    height: 32px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    font-family: 18px;
+}
+  .child:nth-child(2) {
+    background: url(/img/RasmN2.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+  }
+  .child:nth-child(3){
+    background: url(/img/RAsmN3.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+  }
+  .child:nth-child(4){
+    background: url(/img/RasmN4.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+  }
+.child:nth-child(5){
+    background: url(/img/RAsmN5.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(6){
+    background: url(/img/RasmN6.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(7){
+    background: url(/img/RasmN7.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(8){
+    background: url(/img/RasmN8.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(9){
+    background: url(/img/RasmN9.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(10){
+    background: url(/img/RasmN10.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(11){
+    background: url(/img/RasmN11.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(12){
+    background: url(/img/RasmN12.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(13){
+    background: url(/img/RasmN13.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(14){
+    background: url(/img/RasmN14.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.child:nth-child(15){
+    background: url(/img/oxiri.jpg);
+     background-size: 252px 309px;
+   background-repeat: no-repeat;
+   border-radius: 10px;
+}
+.h{
+    max-width: 1200px;
+    width: 100%;
+    height: auto ;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: auto;
+}
+@media(max-width:1200px){
+    .img{
+        display: none;
+
+    }
+    .icon{
+        display: none;
+    }
+
+}
+@media(max-width:780px){
+    .form{
+        width: 400px;
+    }
+}
+@media(max-width:1100px){
+    .tanlov{
+        display: none;
+    }
+}
+@media(max-width:480px){
+    
+}

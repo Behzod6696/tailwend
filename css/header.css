@@ -1,0 +1,43 @@
+.header{
+    width:100% ;
+    height:40px;
+    background-color: rgb(195, 192, 192);
+    display: flex;
+    align-items:center ;
+   
+}
+.logo{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+.malumot{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    
+}
+.sahifa{
+    max-width: 1440px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+@media ( max-width:1024px ){
+    .logo h4{
+        font-size: 12px;
+    }
+    .malumot p{
+        font-size: 12px;
+    }
+    .sahifa{
+        font-size: 12px;
+    }
+}
+@media( max-width:780px){
+    .malumot{
+        display: none;
+    }
+}
+    
